@@ -1,4 +1,3 @@
-cat > Jenkinsfile <<'EOF'
 pipeline {
 
     agent any
@@ -345,4 +344,3 @@ ls -lh dist/
         }
     }
 }
-EOF
